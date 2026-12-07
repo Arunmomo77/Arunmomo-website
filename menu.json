@@ -1,0 +1,50 @@
+[
+  {
+    "id": "momo",
+    "name": "Momos",
+    "description": "Steamed momos served with chutney.",
+    "price": 70,
+    "emoji": "🥟",
+    "available": true
+  },
+  {
+    "id": "noodles",
+    "name": "Noodles",
+    "description": "A quick and satisfying noodle serving.",
+    "price": 50,
+    "emoji": "🍜",
+    "available": true
+  },
+  {
+    "id": "chicken-roll",
+    "name": "Chicken Roll",
+    "description": "A savoury chicken roll.",
+    "price": 50,
+    "emoji": "🌯",
+    "available": true
+  },
+  {
+    "id": "egg-roll",
+    "name": "Egg Roll",
+    "description": "A freshly prepared egg roll.",
+    "price": 50,
+    "emoji": "🌯",
+    "available": true
+  },
+  {
+    "id": "paratha",
+    "name": "Paratha",
+    "description": "A warm, flaky paratha.",
+    "price": 30,
+    "emoji": "🫓",
+    "available": true
+  },
+  {
+    "id": "tea",
+    "name": "Tea",
+    "description": "A comforting cup of tea.",
+    "price": 20,
+    "emoji": "☕",
+    "available": true
+  }
+]
